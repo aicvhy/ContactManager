@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- Add Contact -->
+    <item
+        android:id="@+id/action_add_contact"
+        android:icon="@android:drawable/ic_input_add"
+        android:title="Add Contact"
+        app:showAsAction="ifRoom" />
+
+    <!-- Sort submenu -->
+    <item
+        android:id="@+id/action_sort"
+        android:title="Sort By"
+        app:showAsAction="never">
+        <menu>
+            <item
+                android:id="@+id/action_sort_name"
+                android:title="Name (A-Z)" />
+            <item
+                android:id="@+id/action_sort_recent"
+                android:title="Recently Updated" />
+            <item
+                android:id="@+id/action_sort_company"
+                android:title="Company" />
+        </menu>
+    </item>
+
+    <item
+        android:id="@+id/action_import_vcf"
+        android:title="Import VCF"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_export_vcf"
+        android:title="Export VCF"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_delete_all"
+        android:title="Delete All Contacts"
+        app:showAsAction="never" />
+
+</menu>

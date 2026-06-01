@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Contact Manager</string>
+    <string name="add_contact">Add Contact</string>
+    <string name="edit_contact">Edit Contact</string>
+    <string name="search_contacts">Search contacts…</string>
+    <string name="no_contacts">No contacts found</string>
+    <string name="delete_contact">Delete Contact</string>
+    <string name="delete_all">Delete All Contacts</string>
+    <string name="favorites">Favorites</string>
+    <string name="groups">Groups</string>
+    <string name="import_vcf">Import VCF</string>
+    <string name="export_vcf">Export VCF</string>
+    <string name="call">Call</string>
+    <string name="sms">Message</string>
+    <string name="email">Email</string>
+    <string name="share">Share</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="undo">Undo</string>
+</resources>

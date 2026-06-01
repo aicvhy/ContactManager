@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Brand Colors -->
+    <color name="colorPrimary">#1565C0</color>
+    <color name="colorPrimaryDark">#0D47A1</color>
+    <color name="colorAccent">#00BCD4</color>
+    <color name="colorSecondary">#FFB300</color>
+
+    <!-- Background -->
+    <color name="background">#F5F5F5</color>
+    <color name="surface">#FFFFFF</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="link_color">#1565C0</color>
+
+    <!-- Search Bar -->
+    <color name="search_box_bg">#E3F2FD</color>
+    <color name="search_text">#212121</color>
+    <color name="search_hint">#90A4AE</color>
+
+    <!-- Chips -->
+    <color name="chip_background">#E3F2FD</color>
+    <color name="chip_text">#1565C0</color>
+
+    <!-- FAB Colors -->
+    <color name="fab_call">#4CAF50</color>
+    <color name="fab_sms">#2196F3</color>
+    <color name="fab_email">#FF5722</color>
+    <color name="fab_edit">#FF9800</color>
+
+    <!-- Bottom nav -->
+    <color name="bottom_nav_active">#1565C0</color>
+    <color name="bottom_nav_inactive">#9E9E9E</color>
+</resources>
